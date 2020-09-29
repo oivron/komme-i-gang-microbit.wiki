@@ -218,8 +218,11 @@ music.play(music.BIRTHDAY)
 ```
  
 7. Sørg for at micro:bit er koblet til PC-en med USB-kabelen som følger med.
+
 8. Overfør programmet ditt til micro:bit med kommandoen Ctrl+F5. Når overføringen er ferdig etter noen få sekunder, vil micro:bit kjøre programmet. Du vil da høre melodien i høyttaleren.
+
 9. Hvis du vil høre melodien en gang til, må du trykke på reset-knappen på baksiden av micro:bit. Da kjøres programmet på nytt.
+
 10. Gjør endring i programmet ditt slik at micro:bit spiller en annen melodi.
 
 Tips: Det kan være vanskelig for synshemmede elever å koble høyttalere til micro:bit. Vanligvis bruker man ledninger med krokodilleklemmer eller bananplugger til dette. I stedet går det an å bruke en enhet som består av en batteripakke, høyttaler (buzzer) og et spor der man kobler til micro:bit. Et eksempel på dette er 4tronix Music Box Mk2.
