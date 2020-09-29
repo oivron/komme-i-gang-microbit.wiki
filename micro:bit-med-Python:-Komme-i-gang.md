@@ -82,6 +82,8 @@ Du har nå laget et utviklingsmiljø for programmering av micro:bit i Python. Om
 I oppgavene under skal du få prøve deg på å programmere både micro:bit og Bit:bot. Men aller først kan det være lurt å prøve noen rene Python-oppgaver.
 
 ### Oppgave 1: Skriv navnet ditt (Python)
+<details>
+<summary>Klikk for å utvide.</summary>
 
 Utstyr: Visual Studio Code.
 
@@ -120,6 +122,7 @@ python navn.py
 ```
 
 11. Gjorde programmet det det skulle?
+</details>
 
 #### Deloppgave B
 
@@ -181,6 +184,8 @@ print("Hei " + navn)
 13. Ta en skjermdump av programvinduet til Visual Studio Code og lim inn bildet her.
 
 ### Oppgave 2: Spill en melodi (micro:bit)
+<details>
+<summary>Klikk for å utvide.</summary>
 
 Nå skal du skrive et lite program som gjør at micro:bit kan spille en melodi.
 
@@ -221,8 +226,11 @@ music.play(music.BIRTHDAY)
 10. Gjør endring i programmet ditt slik at micro:bit spiller en annen melodi.
 
 **Tips**: Det kan være vanskelig for synshemmede elever å koble høyttalere til micro:bit. Vanligvis bruker man ledninger med krokodilleklemmer eller bananplugger til dette. I stedet går det an å bruke en enhet som består av en batteripakke, høyttaler (buzzer) og et spor der man kobler til micro:bit. Et eksempel på dette er 4tronix Music Box Mk2.
+</details>
 
 ### Oppgave 3: Kjør en meter med Bit:bot (Bit:bot)
+<details>
+<summary>Klikk for å utvide.</summary>
 
 I denne oppgaven skal du programmere roboten Bit:bot slik at den kjører én meter rett fram.
 
@@ -251,6 +259,7 @@ Hvilken verdi må du sette inn i stedet for <millisekunder> for at roboten skal 
 8. Slå på Bit:bot med bryteren på baksiden.
 9. Hvis ikke roboten starter automatisk, kan du trykke på reset-knappen på baksiden av micro:bit.
 10. Hvor langt kjørte roboten? For kort eller for langt? Endre i så fall antall millisekunder i programmet ditt slik at roboten kommer nærmere én meter.
+</details>
 
 Disse oppgavene er basert på oppgaver fra [oppgaver.kidsakoder.no/microbit](https://oppgaver.kidsakoder.no/microbit) og [www.vitensenter.no/superbit/elev](https://www.vitensenter.no/superbit/elev).
 
