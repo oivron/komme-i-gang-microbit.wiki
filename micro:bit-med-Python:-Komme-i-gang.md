@@ -262,13 +262,13 @@ Visual Studio Code har mange hurtigtaster, men strengt tatt trenger man ikke så
 
 | Kommando | Hurtigtast |
 | ----------- | ----------- |
-| Ny fil | Ctrl+N |
-| Lagre fil | Ctrl+S |
-| Åpne fil | Ctrl+O |
-| Overføre program til micro:bit | Ctrl+F5 |
-| Problems (feil og advarsler) | Ctrl+Shift+M |
-| Gå til terminal | Ctrl+Ø |
-| Gå til editor (fil) | Ctrl+1 |
+| Ny fil | **Ctrl+N** |
+| Lagre fil | **Ctrl+S** |
+| Åpne fil | **Ctrl+O** |
+| Overføre program til micro:bit | **Ctrl+F5** |
+| Problems (feil og advarsler) | **Ctrl+Shift+M** |
+| Gå til terminal | **Ctrl+Ø** |
+| Gå til editor (fil) | **Ctrl+1** |
 
 ### Tillegg for elever som leser visuelt
 
