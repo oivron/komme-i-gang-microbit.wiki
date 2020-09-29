@@ -260,9 +260,8 @@ Visual Studio Code har mange hurtigtaster, men strengt tatt trenger man ikke så
 
 ### Generelle
 
-| Syntax | Description |
-| ----------- | ----------- |
 | Kommando | Hurtigtast |
+| ----------- | ----------- |
 | Ny fil | Ctrl+N |
 | Lagre fil | Ctrl+S |
 | Åpne fil | Ctrl+O |
@@ -273,9 +272,8 @@ Visual Studio Code har mange hurtigtaster, men strengt tatt trenger man ikke så
 
 ### Tillegg for elever som leser visuelt
 
-| Syntax | Description |
-| ----------- | ----------- |
 | Kommando | Hurtigtast |
+| ----------- | ----------- |
 | Color Theme (fargeoppsett) | Ctrl+K, Ctrl+T |
 | File Icon Theme (visning av ikoner) | Ctrl+Shift+P, søk etter “file icon theme” |
 | Zoom | Ctrl++/Ctrl+- |
