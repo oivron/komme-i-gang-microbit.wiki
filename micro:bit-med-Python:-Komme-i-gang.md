@@ -74,7 +74,7 @@ Nå har du installert alt som er nødvendig. Kjør nå en kommando i Visual Stud
 - Søk etter og velg kommandoen micro:bit Prepare.
 - Når du har fått beskjed om at dette var vellykket, trykk Ctrl+Shift+P og velg kommandoen Reload Window.
 
-Du har nå laget et utviklingsmiljø for programmering av micro:bit i Python. Om du ikke forsto alt, så spiller ikke det noen rolle. Men hvis du ønsker å lære mer, finner du mye informasjon på [code.visualstudio.com](code.visualstudio.com). Hensikten med denne installasjonsveiviseren, er å gjøre det så enkelt som mulig for eleven.
+Du har nå laget et utviklingsmiljø for programmering av micro:bit i Python. Om du ikke forsto alt, så spiller ikke det noen rolle. Men hvis du ønsker å lære mer, finner du mye informasjon på [code.visualstudio.com](https://code.visualstudio.com). Hensikten med denne installasjonsveiviseren, er å gjøre det så enkelt som mulig for eleven.
 
 
 ## Komme i gang med programmering
