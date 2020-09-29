@@ -26,7 +26,7 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 
 ### Python
 
-![Installasjonsveiviser for Python](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/pyton.png)
+![Installasjonsveiviser for Python](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/python.png)
 
 1. Last ned Python 3 fra [python.org/downloads](python.org/downloads).
 2. Kryss av for Add Python to PATH.
