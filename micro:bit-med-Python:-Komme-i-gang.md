@@ -58,7 +58,7 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 
 9. Mappen du valgte åpnes nå i Explorer-feltet i Visual Studio Code. Alle filer du oppretter blir lagret i denne mappen.
 
-![Extension-feltet i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode Extension.png)
+![Extension-feltet i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode%20Extension.png)
 
 #### Legg til extensions
 10. Åpne nå Extensions (Ctrl+Shift+X). Dette gir deg et nytt felt til venstre i programvinduet.
