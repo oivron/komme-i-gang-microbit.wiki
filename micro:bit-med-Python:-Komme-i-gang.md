@@ -291,7 +291,7 @@ Visual Studio Code hurtigtaster: [code.visualstudio.com/shortcuts/keyboard-short
 
 Alle som driver med programmering, skriver feil i programkoden. Derfor er det viktig å lære hvordan man kan finne og rette de feilene som oppstår.
 
-![Visual Studio code feilretting](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode Linter.png)
+![Visual Studio code feilretting](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode%20Linter.png)
 
 ### Problems
 
