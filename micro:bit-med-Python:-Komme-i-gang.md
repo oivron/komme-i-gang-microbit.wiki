@@ -133,7 +133,7 @@ I denne deloppgaven skal du utvide programmet fra deloppgave A. Vi kan få progr
 ```
 input("Hva heter du?")
 ```
- 
+
 5. For at programmet ditt skal klare å ta vare på svaret du gir, må vi bruke noe som kalles en variabel. En variabel må ha et navn og brukes til å lagre en verdi. En variabel har derfor både et navn og en verdi. Det svaret du gir på funksjonen input blir da lagret i variabelen. Du kan kalle variabelen for navn.
 
 Hver instruksjon i Python skal skrives på en ny, blank linje. Før du skriver neste instruksjon, må du derfor trykke Enter.
@@ -143,40 +143,40 @@ Skriv variabelnavnet og et likhetstegn foran input-setningen du nettopp skrev:
 ```
 navn = input("Hva heter du?")
 ```
- 
+
 6. Til slutt i dette programmet skal du bruke print-funksjonen på nytt. Da kan vi få programmet til å skrive ut verdien på variabelen navn. Men du skal bruke print litt annerledes enn i deloppgave A. Når vi bruker anførselstegn, vil meldingen som står mellom anførselstegnene bli skrevet ut nøyaktig slik det står. For å få skrevet ut verdien til variabelen navn, kan vi ikke bruke anførselstegn:
 
 ```
 print(navn)
 ```
- 
+
 7. Programmet ditt skal nå se slik ut:
 
 ```
 navn = input("Hva heter du?")
 print(navn)
 ```
- 
+
 8. Lagre endringene (Ctrl+S), gå tilbake til Terminal (Ctrl+Ø), og kjør programmet på nytt:
 
 ```
 python hvaheterdu.py
 ```
- 
+
 9. Hva skjedde da du kjørte programmet?
 10. Du skal nå endre litt på print-funksjonen du nettopp brukte. I tillegg til å skrive verdien på variabelen navn, skal programmet også skrive en liten melding. Husk at vi må bruke anførselstegn for å skrive ut en melding nøyaktig slik den står, men at vi må sløyfe anførselstegnene når vi skal skrive ut en variabel. For å skrive ut både en melding og en variabel, må du skrive følgende:
 
 ```
 print("Hei " + navn)
 ```
- 
+
 11. Legg merke til at det står et mellomrom etter ordet hei. Det er for at Hei og verdien til variabelen navn ikke skal står helt inntil hverandre. Det ser bedre ut. Programmet ditt ser nå slik ut:
 
 ```
 navn = input("Hva heter du?")
 print("Hei " + navn)
 ```
- 
+
 12. Lagre endringene (Ctrl+S), gå tilbake til Terminal (Ctrl+Ø) og kjør programmet på nytt. Hva ble annerledes denne gang?
 13. Ta en skjermdump av programvinduet til Visual Studio Code og lim inn bildet her.
 
