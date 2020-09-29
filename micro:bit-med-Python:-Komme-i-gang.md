@@ -1,4 +1,4 @@
-[Smartby med micro:bit og Bit:bot XL](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/Smartby.jpg)
+[Smartby med micro:bit og Bit:bot XL](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/Smartby.png)
 
 ## Innledning
 
