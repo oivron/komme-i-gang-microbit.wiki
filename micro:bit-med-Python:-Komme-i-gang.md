@@ -97,23 +97,23 @@ I denne deloppgaven skal du lage et lite program som skriver en melding på skje
 print("Anna")
 ```
 
-4. Lagre filen (Ctrl+S).
-5. Gå til Terminal i Visual Studio Code (Ctrl+Ø).
+4. Lagre filen (**Ctrl+S**).
+5. Gå til Terminal i Visual Studio Code (**Ctrl+Ø**).
 6. Skriv kommandoen for å kjøre programmet ditt. Du må skrive python etterfulgt av navnet på fila som inneholder programmet ditt:
 
 ```
 python navn.py
 ```
 
-7. For å se hva programmet ditt skrev på skjermen, kan du bruke Ctrl+Pil opp. Ble det riktig?
-8. Gå tilbake til programmet ditt med Ctrl+1.
+7. For å se hva programmet ditt skrev på skjermen, kan du bruke **Ctrl+Pil opp**. Ble det riktig?
+8. Gå tilbake til programmet ditt med **Ctrl+1**.
 9. Gjør en endring i programmet ditt slik at programmet i stedet skriver «Hei på deg» og så navnet ditt. For eksempel: «Hei på deg, Anna».
 
 ```
 print("Hei på deg, Anna")
 ```
 
-10. Lagre endringene (Ctrl+S) og gå tilbake til Terminal (Ctrl+Ø). Kjør programmet på nytt:
+10. Lagre endringene (**Ctrl+S**) og gå tilbake til Terminal (**Ctrl+Ø**). Kjør programmet på nytt:
 
 ```
 python navn.py
@@ -125,9 +125,9 @@ python navn.py
 
 I denne deloppgaven skal du utvide programmet fra deloppgave A. Vi kan få programmet til å spørre etter navnet på den som skal kjøre programmet. Hun må da taste inn navnet sitt. Til slutt skal programmet skrive navnet på skjermen.
 
-1. Gå først tilbake til programmet ditt (Ctrl+1).
-2. Opprett en ny fil (Ctrl+N).
-3. Lagre filen (Ctrl+S). Gi filen et navn (for eksempel hvaheterdu.py).
+1. Gå først tilbake til programmet ditt (**Ctrl+1**).
+2. Opprett en ny fil (**Ctrl+N**).
+3. Lagre filen (**Ctrl+S**). Gi filen et navn (for eksempel hvaheterdu.py).
 4. Først må vi bruke en funksjon som heter input. Input bruker vi litt på samme måte som print, det vil si at vi trenger parenteser etter input og anførselstegn inne i parentesene. Når programmet inneholder input, vil programmet stoppe opp og vente på svar fra deg. Du må da skrive inn et svar og trykke Enter:
 
 ```
@@ -157,7 +157,7 @@ navn = input("Hva heter du?")
 print(navn)
 ```
 
-8. Lagre endringene (Ctrl+S), gå tilbake til Terminal (Ctrl+Ø), og kjør programmet på nytt:
+8. Lagre endringene (**Ctrl+S**), gå tilbake til Terminal (**Ctrl+Ø**), og kjør programmet på nytt:
 
 ```
 python hvaheterdu.py
@@ -177,7 +177,7 @@ navn = input("Hva heter du?")
 print("Hei " + navn)
 ```
 
-12. Lagre endringene (Ctrl+S), gå tilbake til Terminal (Ctrl+Ø) og kjør programmet på nytt. Hva ble annerledes denne gang?
+12. Lagre endringene (**Ctrl+S**), gå tilbake til Terminal (**Ctrl+Ø**) og kjør programmet på nytt. Hva ble annerledes denne gang?
 13. Ta en skjermdump av programvinduet til Visual Studio Code og lim inn bildet her.
 
 ### Oppgave 2: Spill en melodi (micro:bit)
@@ -186,8 +186,8 @@ Nå skal du skrive et lite program som gjør at micro:bit kan spille en melodi.
 
 Utstyr: micro:bit, høyttalere, Visual Studio Code. 
 
-1. Opprett en ny fil (Ctrl+N).
-2. Lagre filen (Ctrl+S). Gi filen et navn i feltet Filnavn og velg Python i feltet Filtype. (Eller skriv hele filnavnet direkte i feltet Filnavn, for eksempel melodi.py.) Alle Python-filer skal ha etternavnet .py. Da vet Visual Studio Code at du programmerer i Python.
+1. Opprett en ny fil (**Ctrl+N**).
+2. Lagre filen (**Ctrl+S**). Gi filen et navn i feltet Filnavn og velg Python i feltet Filtype. (Eller skriv hele filnavnet direkte i feltet Filnavn, for eksempel melodi.py.) Alle Python-filer skal ha etternavnet .py. Da vet Visual Studio Code at du programmerer i Python.
 3. Når du programmerer micro:bit, må programmet alltid starte med at du gjør micro:bit-modulene tilgjengelig for programmet ditt:
 
 ```
@@ -206,7 +206,7 @@ import music
 music.play(music.BIRTHDAY)
 ```
 
-6. Lagre endringene du har gjort i programmet (Ctrl+S). Programmet ditt skal nå se slik ut:
+6. Lagre endringene du har gjort i programmet (**Ctrl+S**). Programmet ditt skal nå se slik ut:
 
 ```
 from microbit import *
@@ -216,11 +216,11 @@ music.play(music.BIRTHDAY)
 ```
 
 7. Sørg for at micro:bit er koblet til PC-en med USB-kabelen som følger med.
-8. Overfør programmet ditt til micro:bit med kommandoen Ctrl+F5. Når overføringen er ferdig etter noen få sekunder, vil micro:bit kjøre programmet. Du vil da høre melodien i høyttaleren.
+8. Overfør programmet ditt til micro:bit med kommandoen **Ctrl+F5**. Når overføringen er ferdig etter noen få sekunder, vil micro:bit kjøre programmet. Du vil da høre melodien i høyttaleren.
 9. Hvis du vil høre melodien en gang til, må du trykke på reset-knappen på baksiden av micro:bit. Da kjøres programmet på nytt.
 10. Gjør endring i programmet ditt slik at micro:bit spiller en annen melodi.
 
-Tips: Det kan være vanskelig for synshemmede elever å koble høyttalere til micro:bit. Vanligvis bruker man ledninger med krokodilleklemmer eller bananplugger til dette. I stedet går det an å bruke en enhet som består av en batteripakke, høyttaler (buzzer) og et spor der man kobler til micro:bit. Et eksempel på dette er 4tronix Music Box Mk2.
+**Tips**: Det kan være vanskelig for synshemmede elever å koble høyttalere til micro:bit. Vanligvis bruker man ledninger med krokodilleklemmer eller bananplugger til dette. I stedet går det an å bruke en enhet som består av en batteripakke, høyttaler (buzzer) og et spor der man kobler til micro:bit. Et eksempel på dette er 4tronix Music Box Mk2.
 
 ### Oppgave 3: Kjør en meter med Bit:bot (Bit:bot)
 
@@ -228,8 +228,8 @@ I denne oppgaven skal du programmere roboten Bit:bot slik at den kjører én met
 
 Utstyr: micro:bit, Bit:bot XL, Visual Studio Code.
 
-1. Lag en ny fil (Ctrl+N) i Visual Studio Code.
-2. Lagre filen (Ctrl+S).
+1. Lag en ny fil (**Ctrl+N**) i Visual Studio Code.
+2. Lagre filen (**Ctrl+S**).
 3. I tillegg til den vanlige import-setningen for micro:bit, trenger du en import-setning for Bit:bot:
 
 ```
@@ -246,7 +246,7 @@ bitbot.goms(FORWARD, 50, <millisekunder>)
 Hvilken verdi må du sette inn i stedet for <millisekunder> for at roboten skal gå én meter rett fram? Verdien skal altså oppgis i millisekunder. Hvor mye er det?
 
 5. Pass på at Bit:bot er slått av (knapp på baksiden) før du overfører programmet!
-6. Lagre programmet ditt, koble til micro:bit og overfør med Ctrl+F5.
+6. Lagre programmet ditt, koble til micro:bit og overfør med **Ctrl+F5**.
 7. Koble USB-ledningen fra micro:bit og sett det inn i sporet på Bit:bot slik at de to knappene (A og B) vender framover.
 8. Slå på Bit:bot med bryteren på baksiden.
 9. Hvis ikke roboten starter automatisk, kan du trykke på reset-knappen på baksiden av micro:bit.
@@ -294,11 +294,11 @@ Alle som driver med programmering, skriver feil i programkoden. Derfor er det vi
 
 ### Problems
 
-I panelet Problems (Ctrl+Shift+M) vises en liste over advarsler og feil i programkoden din. Dette er feil og advarsler som dukker opp mens du programmerer. Bruk pil opp eller ned for å se advarslene i lista. Trykk Enter for å gå direkte til det stedet i programkoden som advarselen viser til.
+I panelet Problems (**Ctrl+Shift+M**) vises en liste over advarsler og feil i programkoden din. Dette er feil og advarsler som dukker opp mens du programmerer. Bruk pil opp eller ned for å se advarslene i lista. Trykk Enter for å gå direkte til det stedet i programkoden som advarselen viser til.
 
 Vær klar over at lista viser feil og advarsler for alle åpne filer i Visual Studio Code. Det kan derfor lønne seg å bare ha en fil åpen av gangen.
 
-NB! Under Problems vil du ikke få fram feil i koden som er knyttet til modulene music og speech.
+**NB!** Under Problems vil du ikke få fram feil i koden som er knyttet til modulene music og speech.
 
 ## Tillegg C: Dokumentasjon
 
