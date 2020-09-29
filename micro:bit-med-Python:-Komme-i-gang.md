@@ -109,11 +109,15 @@ python navn.py
 8. Gå tilbake til programmet ditt med Ctrl+1.
 9. Gjør en endring i programmet ditt slik at programmet i stedet skriver «Hei på deg» og så navnet ditt. For eksempel: «Hei på deg, Anna».
 
-`print("Hei på deg, Anna")`
+```
+print("Hei på deg, Anna")
+```
  
 10. Lagre endringene (Ctrl+S) og gå tilbake til Terminal (Ctrl+Ø). Kjør programmet på nytt:
 
-`python navn.py`
+```
+python navn.py
+```
  
 11. Gjorde programmet det det skulle?
 
@@ -126,7 +130,9 @@ I denne deloppgaven skal du utvide programmet fra deloppgave A. Vi kan få progr
 3. Lagre filen (Ctrl+S). Gi filen et navn (for eksempel hvaheterdu.py).
 4. Først må vi bruke en funksjon som heter input. Input bruker vi litt på samme måte som print, det vil si at vi trenger parenteser etter input og anførselstegn inne i parentesene. Når programmet inneholder input, vil programmet stoppe opp og vente på svar fra deg. Du må da skrive inn et svar og trykke Enter:
 
-`input("Hva heter du?")`
+```
+input("Hva heter du?")
+```
  
 5. For at programmet ditt skal klare å ta vare på svaret du gir, må vi bruke noe som kalles en variabel. En variabel må ha et navn og brukes til å lagre en verdi. En variabel har derfor både et navn og en verdi. Det svaret du gir på funksjonen input blir da lagret i variabelen. Du kan kalle variabelen for navn.
 
@@ -134,11 +140,15 @@ Hver instruksjon i Python skal skrives på en ny, blank linje. Før du skriver n
 
 Skriv variabelnavnet og et likhetstegn foran input-setningen du nettopp skrev:
 
-`navn = input("Hva heter du?")`
+```
+navn = input("Hva heter du?")
+```
  
 6. Til slutt i dette programmet skal du bruke print-funksjonen på nytt. Da kan vi få programmet til å skrive ut verdien på variabelen navn. Men du skal bruke print litt annerledes enn i deloppgave A. Når vi bruker anførselstegn, vil meldingen som står mellom anførselstegnene bli skrevet ut nøyaktig slik det står. For å få skrevet ut verdien til variabelen navn, kan vi ikke bruke anførselstegn:
 
-`print(navn)`
+```
+print(navn)
+```
  
 7. Programmet ditt skal nå se slik ut:
 
@@ -149,18 +159,24 @@ print(navn)
  
 8. Lagre endringene (Ctrl+S), gå tilbake til Terminal (Ctrl+Ø), og kjør programmet på nytt:
 
-`python hvaheterdu.py`
+```
+python hvaheterdu.py
+```
  
 9. Hva skjedde da du kjørte programmet?
 
 10. Du skal nå endre litt på print-funksjonen du brukte. I tillegg til å skrive verdien på variabelen navn, skal programmet også skrive en liten melding. Husk at vi må bruke anførselstegn for å skrive ut en melding nøyaktig slik den står, men at vi må sløyfe anførselstegnene når vi skal skrive ut en variabel. For å skrive ut både en melding og en variabel, må du skrive følgende:
 
-`print("Hei " + navn)`
+```
+print("Hei " + navn)
+```
  
 11. Legg merke til at det står et mellomrom etter ordet hei. Det er for at Hei og verdien til variabelen navn ikke skal står helt inntil hverandre. Det ser bedre ut. Programmet ditt ser nå slik ut:
-navn = input("Hva heter du?")
 
-`print("Hei " + navn)`
+```
+navn = input("Hva heter du?")
+print("Hei " + navn)
+```
  
 12. Lagre endringene (Ctrl+S), gå tilbake til Terminal (Ctrl+Ø) og kjør programmet på nytt. Hva ble annerledes denne gang?
 13. Ta en skjermdump av programvinduet til Visual Studio Code og lim inn bildet her.
@@ -175,15 +191,21 @@ Utstyr: micro:bit, høyttalere, Visual Studio Code.
 2. Lagre filen (Ctrl+S). Gi filen et navn i feltet Filnavn og velg Python i feltet Filtype. (Eller skriv hele filnavnet direkte i feltet Filnavn, for eksempel melodi.py.) Alle Python-filer skal ha etternavnet .py. Da vet Visual Studio Code at du programmerer i Python.
 3. Når du programmerer micro:bit, må programmet alltid starte med at du gjør micro:bit-modulene tilgjengelig for programmet ditt:
 
-`from microbit import *`
+```
+from microbit import *
+```
  
 4. Og for at micro:bit skal kunne spille en melodi, trenger du å importere music-modulen også:
 
-`import music`
+```
+import music
+```
  
 5. Nå skal du skrive setningen som gjør at micro:bit spiller melodien Happy birthday. Legg merke til at du må skrive navnet på melodien med store bokstaver (BIRTHDAY). La det gjerne være en blank linje mellom import-setningene og resten av programmet.
 
-`music.play(music.BIRTHDAY)`
+```
+music.play(music.BIRTHDAY)
+```
  
 6. Lagre endringene du har gjort i programmet (Ctrl+S). Programmet ditt skal nå se slik ut:
 
@@ -218,7 +240,9 @@ from bitbot import *
 
 4. For å få Bit:bot til å kjøre rett fram, kan du bruke en metode som heter goms (go milliseconds). goms krever at du oppgir 3 såkalte argumenter, nemlig retning (FORWARD eller REVERSE), hastighet (0-100%) og tid (antall millisekunder). Når du skal bruke metodene som hører til Bit:bot, begynner du setningene med bitbot etterfulgt av punktum:
 
-`bitbot.goms(FORWARD, 50, <millisekunder>)`
+```
+bitbot.goms(FORWARD, 50, <millisekunder>)
+```
 
 Hvilken verdi må du sette inn i stedet for <millisekunder> for at roboten skal gå én meter rett fram? Verdien skal altså oppgis i millisekunder. Hvor mye er det?
 
@@ -300,7 +324,9 @@ bias(direction, percent)
 
 Brukes for å korrigere Bit:bot slik at den ikke drar mot høyre eller venstre, men følger en rett linje. Hvis roboten drar mot høyre med for eksempel 10 cm over en distanse på 1 meter, kan dette korrigeres ved å velge direction=left og percent=10:
 
-`bitbot.bias(LEFT, 10)`
+```
+bitbot.bias(LEFT, 10)
+```
 
 bias-metoden trenger du bare å bruke én gang i programmet ditt. Sett den øverst, rett etter import-setningene.
 
@@ -314,7 +340,9 @@ go(direction, speed)
 
 Kjører roboten forover eller bakover med en bestemt hastighet. Retningen bestemmes med direction og hastigheten med speed. Speed oppgis i prosent. Å kjøre roboten forover med 40% hastighet, skrives slik:
 
-`bitbot.go(FORWARD, 40)`
+```
+bitbot.go(FORWARD, 40)
+```
 
 ####goms
 
@@ -327,7 +355,9 @@ goms(direction, speed, duration)
 
 Samme som go, men spesifiserer også hvor lenge roboten skal kjøre. Å kjøre roboten bakover med 60% hastighet i 2 sekunder skrives slik:
 
-`bitbot.goms(REVERSE, 60, 2000)`
+```
+bitbot.goms(REVERSE, 60, 2000)
+```
 
 #### spin
 
@@ -339,7 +369,9 @@ spin(direction, speed)
 
 Brukes for å snu eller rotere roboten. Retningen bestemmes av direction og hastigheten med speed. Når roboten roterer, vil det ene hjulet gå forover, mens det andre går bakover. Den vil med andre ord rotere uten å bevege seg forover eller bakover. For å snu roboten mot høyre med hastighet 30%, må vi skrive:
 
-`bitbot.spin(RIGHT, 30)`
+```
+bitbot.spin(RIGHT, 30)
+```
 
 #### spinms
 
@@ -352,7 +384,9 @@ spinms(direction, speed, duration)
 
 Samme som spin, men spesifiserer også hvor lenge roboten skal rotere. Å rotere roboten mot venstre med 50% hastighet i et halvt sekund skrives slik:
 
-`bitbot.spinms(LEFT, 50, 500)`
+```
+bitbot.spinms(LEFT, 50, 500)
+```
 
 #### buzz
 
@@ -363,7 +397,9 @@ buzz(duration)
 
 Buzz brukes for å la roboten lage et pipesignal. Hvis vi vil la roboten pipe i et tidels sekund, skriver vi:
 
-`bitbot.buzz(100)`
+```
+bitbot.buzz(100)
+```
 
 #### linesensor
 
@@ -401,7 +437,8 @@ NB! Sonar-metoden forutsetter at sonar-enheten er montert på Bit:bot XL. Denne 
 
 #### stop
 
-`stop()`
+```
+stop()```
 
 Stopper roboten.
 
