@@ -255,6 +255,8 @@ Hvilken verdi må du sette inn i stedet for <millisekunder> for at roboten skal 
 Disse oppgavene er basert på oppgaver fra [oppgaver.kidsakoder.no/microbit](https://oppgaver.kidsakoder.no/microbit) og [www.vitensenter.no/superbit/elev](https://www.vitensenter.no/superbit/elev).
 
 ## Tillegg A: Hurtigtaster
+<details>
+<summary>Klikk for å utvide.</summary>
 
 Visual Studio Code har mange hurtigtaster, men strengt tatt trenger man ikke så mange for å bruke programmet.
 
@@ -282,6 +284,7 @@ Visual Studio Code har mange hurtigtaster, men strengt tatt trenger man ikke så
 | Panel vis/skjul | **Ctrl+J** |
 
 Visual Studio Code hurtigtaster: [code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf).
+</details>
 
 ## Tillegg B: Rette feil i programmet
 
