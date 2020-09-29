@@ -193,19 +193,19 @@ Utstyr: micro:bit, høyttalere, Visual Studio Code.
 ```
 from microbit import *
 ```
- 
+
 4. Og for at micro:bit skal kunne spille en melodi, trenger du å importere music-modulen også:
 
 ```
 import music
 ```
- 
+
 5. Nå skal du skrive setningen som gjør at micro:bit spiller melodien Happy birthday. Legg merke til at du må skrive navnet på melodien med store bokstaver (BIRTHDAY). La det gjerne være en blank linje mellom import-setningene og resten av programmet.
 
 ```
 music.play(music.BIRTHDAY)
 ```
- 
+
 6. Lagre endringene du har gjort i programmet (Ctrl+S). Programmet ditt skal nå se slik ut:
 
 ```
@@ -214,7 +214,7 @@ import music
 
 music.play(music.BIRTHDAY)
 ```
- 
+
 7. Sørg for at micro:bit er koblet til PC-en med USB-kabelen som følger med.
 8. Overfør programmet ditt til micro:bit med kommandoen Ctrl+F5. Når overføringen er ferdig etter noen få sekunder, vil micro:bit kjøre programmet. Du vil da høre melodien i høyttaleren.
 9. Hvis du vil høre melodien en gang til, må du trykke på reset-knappen på baksiden av micro:bit. Da kjøres programmet på nytt.
