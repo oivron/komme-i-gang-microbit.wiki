@@ -1,4 +1,3 @@
-![Smartby med micro:bit og Bit:bot XL](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/Smartby.png)
 ![Smartby med micro:bit og Bit:bot XL](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/Smartby-med-microbit-og-Bitbot.jpg)
 
 ## Innledning
@@ -27,7 +26,7 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 
 ### Python
 
-[Bilde](https://github.com/oivron/coding-without-seeing/blob/master/img/BlueBot.PNG)
+![Installasjonsveiviser for Python](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/pyton.png)
 
 1. Last ned Python 3 fra [python.org/downloads](python.org/downloads).
 2. Kryss av for Add Python to PATH.
@@ -36,7 +35,7 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 
 ### Visual Studio Code
 
-[Bilde](https://github.com/oivron/coding-without-seeing/blob/master/img/BlueBot.PNG)
+![Startskjerm for Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/Visual Studio code.png)
 
 #### Installasjon
 1. Last ned Visual Studio Code fra [code.visualstudio.com](code.visualstudio.com).
@@ -44,22 +43,22 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 3. Velg I accept the agreement og behold standardvalgene gjennom hele veiviseren.
 4. Åpne programmet.
 
-[Bilde](https://github.com/oivron/coding-without-seeing/blob/master/img/BlueBot.PNG)
+![Knappen Open Folder i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode Open.png)
 
 #### Legg til mappe
 5. Åpne Explorer (Ctrl+Shift+E) og legg merke til at du får fram et nytt felt til venstre i programvinduet.
 6. I Explorer-feltet vil det stå: «You have not yet opened a folder».
 7. Velg knappen Open Folder eller bruk Ctrl+K etterfulgt av Ctrl+O.
 
-[Bilde](https://github.com/oivron/coding-without-seeing/blob/master/img/BlueBot.PNG)
+![Åpne-dialog i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/Open dialog.png)
 
 8. Du får fram en dialogboks. Opprett en ny mappe og gi den et beskrivende navn, for eksempel koding, programmering e.l. Unngå mappenavn som Microbit og Bitbot. Gå inn i den nye mappen og velg deretter knappen Velg mappe.
 
-[Bilde](https://github.com/oivron/coding-without-seeing/blob/master/img/BlueBot.PNG)
+![Explorer-feltet i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode Explorer.png)
 
 9. Mappen du valgte åpnes nå i Explorer-feltet i Visual Studio Code. Alle filer du oppretter blir lagret i denne mappen.
 
-[Bilde](https://github.com/oivron/coding-without-seeing/blob/master/img/BlueBot.PNG)
+![Extension-feltet i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode Extension.png)
 
 #### Legg til extensions
 10. Åpne nå Extensions (Ctrl+Shift+X). Dette gir deg et nytt felt til venstre i programvinduet.
