@@ -274,12 +274,12 @@ Visual Studio Code har mange hurtigtaster, men strengt tatt trenger man ikke så
 
 | Kommando | Hurtigtast |
 | ----------- | ----------- |
-| Color Theme (fargeoppsett) | Ctrl+K, Ctrl+T |
-| File Icon Theme (visning av ikoner) | Ctrl+Shift+P, søk etter “file icon theme” |
-| Zoom | Ctrl++/Ctrl+- |
-| Zen mode (enkelt oppsett) | Ctrl+K, Z |
-| Sidebar vis/skjul | Ctrl+B |
-| Panel vis/skjul | Ctrl+J |
+| Color Theme (fargeoppsett) | **Ctrl+K, Ctrl+T** |
+| File Icon Theme (visning av ikoner) | **Ctrl+Shift+P**, søk etter “file icon theme” |
+| Zoom | **Ctrl++/Ctrl+-** |
+| Zen mode (enkelt oppsett) | **Ctrl+K, Z** |
+| Sidebar vis/skjul | **Ctrl+B** |
+| Panel vis/skjul | **Ctrl+J** |
 
 Visual Studio Code hurtigtaster: [code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf).
 
