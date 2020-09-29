@@ -136,9 +136,9 @@ input("Hva heter du?")
 
 5. For at programmet ditt skal klare å ta vare på svaret du gir, må vi bruke noe som kalles en variabel. En variabel må ha et navn og brukes til å lagre en verdi. En variabel har derfor både et navn og en verdi. Det svaret du gir på funksjonen input blir da lagret i variabelen. Du kan kalle variabelen for navn.
 
-Hver instruksjon i Python skal skrives på en ny, blank linje. Før du skriver neste instruksjon, må du derfor trykke Enter.
+   Hver instruksjon i Python skal skrives på en ny, blank linje. Før du skriver neste instruksjon, må du derfor trykke Enter.
 
-Skriv variabelnavnet og et likhetstegn foran input-setningen du nettopp skrev:
+   Skriv variabelnavnet og et likhetstegn foran input-setningen du nettopp skrev:
 
 ```
 navn = input("Hva heter du?")
