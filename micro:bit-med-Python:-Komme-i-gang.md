@@ -262,9 +262,6 @@ Visual Studio Code har mange hurtigtaster, men strengt tatt trenger man ikke så
 
 | Syntax | Description |
 | ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text | 
-
 | Kommando | Hurtigtast |
 | Ny fil | Ctrl+N |
 | Lagre fil | Ctrl+S |
