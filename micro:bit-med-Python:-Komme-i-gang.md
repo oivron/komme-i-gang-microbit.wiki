@@ -6,15 +6,15 @@ I denne veilederen forklarer vi hvordan du kommer i gang med å programmere micr
 
 For å komme i gang må du først gå gjennom kapittelet om installasjon. Tilleggene er nyttige for å få mer ut av programmeringen og micro:bit, men ikke strengt tatt nødvendige for å ta fatt på oppgavene.
 
-micro:bit kan brukes alene eller sammen med forskjellige tilbehør. I forbindelse med prosjektet super:bit er roboten Bit:bot veldig aktuell. Dette dokumentet beskriver derfor også hvordan du kan komme i gang med Bit:bot. Det er viktig at micro:bit programmeres slik at den gir mening for elever som ikke ser. LED-matrisen på micro:bit er derfor ikke interessant å bruke, i hvert fall ikke alene. Derimot kan lyd, både i form av musikk og syntetisk tale, samt bevegelse være spennende.
+micro:bit kan brukes alene eller sammen med forskjellige tilbehør. I forbindelse med prosjektet [super:bit](https://www.vitensenter.no/superbit/) er roboten Bit:bot veldig aktuell. Dette dokumentet beskriver derfor også hvordan du kan komme i gang med Bit:bot. Det er viktig at micro:bit programmeres slik at den gir mening for elever som ikke ser. LED-matrisen på micro:bit er derfor ikke interessant å bruke, i hvert fall ikke alene. Derimot kan lyd, både i form av musikk og syntetisk tale, samt bevegelse være spennende.
 
-Husk at denne veilederen ikke gir noen innføring i bruk av Python. Grunnleggende kunnskap om tekstprogrammering eller Python anbefales. Det finnes mange ressurser som kan gi deg en god introduksjon til dette programmeringsspråket. Det finnes også tilbud om videreutdanning flere steder. Et eksempel er Universitetet i Oslos tilbud ProFag. ProFag tilbyr etterutdanning i programmering med kursrekke for henholdsvis ungdomsskolen og videregående skole. Alle ressursene til kursene ligger åpne på universitetets nettsider.
+Husk at denne veilederen ikke gir noen innføring i bruk av Python. Grunnleggende kunnskap om tekstprogrammering eller Python anbefales. Det finnes mange ressurser som kan gi deg en god introduksjon til dette programmeringsspråket. Det finnes også tilbud om videreutdanning flere steder. Et eksempel er Universitetet i Oslos tilbud ProFag. ProFag tilbyr etterutdanning i programmering med kursrekke for henholdsvis ungdomsskolen og videregående skole. Alle ressursene til kursene ligger åpne på [universitetets nettsider](https://www.mn.uio.no/kurt/livslang-lering/profag/index.html).
 
 ### Hvorfor Python og Visual Studio Code?
 
 Python er et av de mest utbredte programmeringsspråkene og brukes mye som introduksjon til tekstbasert programmering. Det regnes som et språk det er enkelt å komme i gang med. Det brukes i veldig mange sammenhenger og er derfor et naturlig valg. Men blokkbasert programmering blir ofte ansett som enklere enn tekstbasert. Man slipper å forholde seg direkte til programkoden. I stedet trenger man bare velge blokker med ferdig kode. Som en konsekvens av det, vil man ikke få syntaksfeil i koden. Men tekstbasert programmering trenger ikke være så vanskelig. Dessuten har blokkbasert programmering sine ulemper. Fordelen ved å slippe syntaksfeil i koden er samtidig en stor ulempe. Det å finne og rette feil er en veldig viktig del av å programmere. Alle skriver feil i programkoden, også profesjonelle. Dessuten er blokkbasert programmering uansett bare en start. Skal man fortsette med programmering, vil man før eller siden møte et tekstbasert programmeringsspråk. Det er dette som brukes profesjonelt og i høyere utdanning. Tekstbasert programmering er faktisk like morsomt som blokkbasert. For elever som bruker leselist, er blokkbasert programmering umulig. Det gjelder også for mange elever med alvorlig synssvekkelse som leser visuelt. Flere av de mest kjente løsningene for blokkbasert programmering har dårlige tilpasningsmuligheter, det vil si mangelfulle muligheter for forstørring og kontrastforbedringer.
 
-I Norge har vitensentrene en nøkkelrolle i prosjektet super:bit. Det er vitensentrene som gir opplæring i programmering av micro:bit til elever og lærere. Og det du får er opplæring i bruk av blokkbasert programmering med MakeCode. Men MakeCode kan også brukes til å programmere micro:bit med Python. Hvorfor ikke da like gjerne la eleven bruke MakeCode som Visual Studio Code? Jo, det er mulig, men Visual Studio Code vil likevel være den beste løsningen for elever som bruker leselist og for mange elever med alvorlig synssvekkelse som leser visuelt. Grunnen er at programmet har langt bedre tilpasningsmuligheter, flere hurtigtaster og vil fungere bedre med hjelpemiddelteknologien. Både Visual Studio Code og MakeCode fungerer brukbart sammen med skjermleseren JAWS, men aller best med skjermleseren NVDA.
+I Norge har vitensentrene en nøkkelrolle i prosjektet super:bit. Det er vitensentrene som gir opplæring i programmering av micro:bit til elever og lærere. Og det du får er opplæring i bruk av blokkbasert programmering med [MakeCode](https://makecode.microbit.org/). Men MakeCode kan også brukes til å programmere micro:bit med Python. Hvorfor ikke da like gjerne la eleven bruke MakeCode som Visual Studio Code? Jo, det er mulig, men Visual Studio Code vil likevel være den beste løsningen for elever som bruker leselist og for mange elever med alvorlig synssvekkelse som leser visuelt. Grunnen er at programmet har langt bedre tilpasningsmuligheter, flere hurtigtaster og vil fungere bedre med hjelpemiddelteknologien. Både Visual Studio Code og MakeCode fungerer brukbart sammen med skjermleseren JAWS, men aller best med skjermleseren NVDA.
 
 **NB! For eleven er det viktig at skolen velger enten Visual Studio Code eller MakeCode. Python-koden for micro:bit og Bit:bot vil se forskjellig ut i de to løsningene. Det er derfor ingen god idé å veksle mellom disse. Vi anbefaler at kildekode-editor velges i samarbeid med rådgiver fra Statped.**
 
@@ -74,7 +74,7 @@ Nå har du installert alt som er nødvendig. Kjør nå en kommando i Visual Stud
 - Søk etter og velg kommandoen micro:bit Prepare.
 - Når du har fått beskjed om at dette var vellykket, trykk Ctrl+Shift+P og velg kommandoen Reload Window.
 
-Du har nå laget et utviklingsmiljø for programmering av micro:bit i Python. Om du ikke forsto alt, så spiller ikke det noen rolle. Men hvis du ønsker å lære mer, finner du mye informasjon på code.visualstudio.com. Hensikten med denne installasjonsveiviseren, er å gjøre det så enkelt som mulig for eleven.
+Du har nå laget et utviklingsmiljø for programmering av micro:bit i Python. Om du ikke forsto alt, så spiller ikke det noen rolle. Men hvis du ønsker å lære mer, finner du mye informasjon på [code.visualstudio.com](code.visualstudio.com). Hensikten med denne installasjonsveiviseren, er å gjøre det så enkelt som mulig for eleven.
 
 
 ## Komme i gang med programmering
@@ -93,13 +93,17 @@ I denne deloppgaven skal du lage et lite program som skriver en melding på skje
 2. Lagre filen (Ctrl+S). Gi filen et navn (for eksempel navn.py).
 3. Den første instruksjonen du skal skrive, er en funksjon i Python som heter print. Den brukes for å skrive en melding på skjermen. I dette tilfellet er meldingen navnet ditt (for eksempel Anna). Etter print må selve meldingen stå mellom to parenteser. Og meldingen skal også omsluttes av anførselstegn:
 
-`print("Anna")`
+```
+print("Anna")
+```
  
 4. Lagre filen (Ctrl+S).
 5. Gå til Terminal i Visual Studio Code (Ctrl+Ø).
 6. Skriv kommandoen for å kjøre programmet ditt. Du må skrive python etterfulgt av navnet på fila som inneholder programmet ditt:
 
-`python navn.py`
+```
+python navn.py
+```
  
 7. For å se hva programmet ditt skrev på skjermen, kan du bruke Ctrl+Pil opp. Ble det riktig?
 8. Gå tilbake til programmet ditt med Ctrl+1.
@@ -225,7 +229,7 @@ Hvilken verdi må du sette inn i stedet for <millisekunder> for at roboten skal 
 9. Hvis ikke roboten starter automatisk, kan du trykke på reset-knappen på baksiden av micro:bit.
 10. Hvor langt kjørte roboten? For kort eller for langt? Endre i så fall antall millisekunder i programmet ditt slik at roboten kommer nærmere én meter.
 
-Disse oppgavene er basert på oppgaver fra oppgaver.kidsakoder.no/microbit og www.vitensenter.no/superbit/elev.
+Disse oppgavene er basert på oppgaver fra [oppgaver.kidsakoder.no/microbit](oppgaver.kidsakoder.no/microbit) og [www.vitensenter.no/superbit/elev](www.vitensenter.no/superbit/elev).
 
 ## Tillegg A: Hurtigtaster
 
@@ -257,7 +261,7 @@ Visual Studio Code har mange hurtigtaster, men strengt tatt trenger man ikke så
 | Sidebar vis/skjul | Ctrl+B |
 | Panel vis/skjul | Ctrl+J |
 
-Visual Studio Code hurtigtaster: https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf.
+Visual Studio Code hurtigtaster: [https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf).
 
 ## Tillegg B: Rette feil i programmet
 
@@ -277,8 +281,8 @@ NB! Under Problems vil du ikke få fram feil i koden som er knyttet til modulene
 
 Nedenfor finner du lenker til beskrivelse av funksjonene og metodene som er tilgjengelig for micro:bit og Bit:bot XL. I tillegg er det nyttig å ha litt grunnleggende kunnskap om Python.
 
-- micro:bit: https://microbit-micropython.readthedocs.io/en/latest/index.html
-- Bit:bot XL: https://github.com/oivron/bitbotxl eller under
+- micro:bit: [https://microbit-micropython.readthedocs.io/en/latest/index.html](https://microbit-micropython.readthedocs.io/en/latest/index.html)
+- Bit:bot XL: [https://github.com/oivron/bitbotxl](https://github.com/oivron/bitbotxl) eller under
 
 ### Bit:bot XL dokumentasjon
 
@@ -405,10 +409,10 @@ Vær oppmerksom på at de metodene som har duration som parameter, automatisk vi
 
 ## Tillegg D: Ressurser
 
-- Visual Studio Code hurtigtaster: https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf
-- micro:bit dokumentasjon: https://microbit-micropython.readthedocs.io/en/latest/index.html
-- Bit:bot XL dokumentasjon: https://github.com/oivron/bitbotxl
-- Superbit: https://www.vitensenter.no/superbit/
+- Visual Studio Code hurtigtaster: [https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
+- micro:bit dokumentasjon: [https://microbit-micropython.readthedocs.io/en/latest/index.html](https://microbit-micropython.readthedocs.io/en/latest/index.html)
+- Bit:bot XL dokumentasjon: [https://github.com/oivron/bitbotxl](https://github.com/oivron/bitbotxl)
+- Superbit: [https://www.vitensenter.no/superbit/](https://www.vitensenter.no/superbit/)
 
 
 
