@@ -287,6 +287,8 @@ Visual Studio Code hurtigtaster: [code.visualstudio.com/shortcuts/keyboard-short
 </details>
 
 ## Tillegg B: Rette feil i programmet
+<details>
+<summary>Klikk for å utvide.</summary>
 
 Alle som driver med programmering, skriver feil i programkoden. Derfor er det viktig å lære hvordan man kan finne og rette de feilene som oppstår.
 
@@ -299,8 +301,11 @@ I panelet Problems (**Ctrl+Shift+M**) vises en liste over advarsler og feil i pr
 Vær klar over at lista viser feil og advarsler for alle åpne filer i Visual Studio Code. Det kan derfor lønne seg å bare ha en fil åpen av gangen.
 
 **NB!** Under Problems vil du ikke få fram feil i koden som er knyttet til modulene music og speech.
+</details>
 
 ## Tillegg C: Dokumentasjon
+<details>
+<summary>Klikk for å utvide.</summary>
 
 Nedenfor finner du lenker til beskrivelse av funksjonene og metodene som er tilgjengelig for micro:bit og Bit:bot XL. I tillegg er det nyttig å ha litt grunnleggende kunnskap om Python.
 
@@ -445,19 +450,11 @@ Stopper roboten.
 Vær oppmerksom på at de metodene som har duration som parameter, automatisk vil bruke metoden stop. Du trenger for eksempel ikke bruke stop etter at du har brukt spinms. spinms stopper roboten automatisk etter angitt tid.
 
 ## Tillegg D: Ressurser
+<details>
+<summary>Klikk for å utvide.</summary>
 
 - Visual Studio Code hurtigtaster: [https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
 - micro:bit dokumentasjon: [https://microbit-micropython.readthedocs.io/en/latest/index.html](https://microbit-micropython.readthedocs.io/en/latest/index.html)
 - Bit:bot XL dokumentasjon: [https://github.com/oivron/bitbotxl](https://github.com/oivron/bitbotxl)
 - Superbit: [https://www.vitensenter.no/superbit/](https://www.vitensenter.no/superbit/)
-
-
-
-
-
-
-
-
-
-
-
+</details>
