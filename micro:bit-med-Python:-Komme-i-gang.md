@@ -260,7 +260,7 @@ Visual Studio Code har mange hurtigtaster, men strengt tatt trenger man ikke så
 
 ### Generelle
 
- 	| Syntax | Description |
+| Syntax | Description |
 | ----------- | ----------- |
 | Header | Title |
 | Paragraph | Text | 
