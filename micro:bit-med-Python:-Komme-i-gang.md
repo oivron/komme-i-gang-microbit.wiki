@@ -448,6 +448,7 @@ stop()
 Stopper roboten.
 
 Vær oppmerksom på at de metodene som har duration som parameter, automatisk vil bruke metoden stop. Du trenger for eksempel ikke bruke stop etter at du har brukt spinms. spinms stopper roboten automatisk etter angitt tid.
+</details>
 
 ## Tillegg D: Ressurser
 <details>
