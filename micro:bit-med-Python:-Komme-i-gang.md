@@ -438,7 +438,8 @@ NB! Sonar-metoden forutsetter at sonar-enheten er montert på Bit:bot XL. Denne 
 #### stop
 
 ```
-stop()```
+stop()
+```
 
 Stopper roboten.
 
