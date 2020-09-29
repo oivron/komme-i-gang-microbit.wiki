@@ -96,7 +96,7 @@ I denne deloppgaven skal du lage et lite program som skriver en melding på skje
 ```
 print("Anna")
 ```
- 
+
 4. Lagre filen (Ctrl+S).
 5. Gå til Terminal i Visual Studio Code (Ctrl+Ø).
 6. Skriv kommandoen for å kjøre programmet ditt. Du må skrive python etterfulgt av navnet på fila som inneholder programmet ditt:
@@ -104,7 +104,7 @@ print("Anna")
 ```
 python navn.py
 ```
- 
+
 7. For å se hva programmet ditt skrev på skjermen, kan du bruke Ctrl+Pil opp. Ble det riktig?
 8. Gå tilbake til programmet ditt med Ctrl+1.
 9. Gjør en endring i programmet ditt slik at programmet i stedet skriver «Hei på deg» og så navnet ditt. For eksempel: «Hei på deg, Anna».
@@ -112,13 +112,13 @@ python navn.py
 ```
 print("Hei på deg, Anna")
 ```
- 
+
 10. Lagre endringene (Ctrl+S) og gå tilbake til Terminal (Ctrl+Ø). Kjør programmet på nytt:
 
 ```
 python navn.py
 ```
- 
+
 11. Gjorde programmet det det skulle?
 
 #### Deloppgave B
