@@ -29,9 +29,9 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 ![Installasjonsveiviser for Python](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/python.png)
 
 1. Last ned Python 3 fra [python.org/downloads](https://python.org/downloads).
-2. Kryss av for Add Python to PATH.
-3. Kjør installasjonen ved å velge Install Now.
-4. Velg Close når installasjonen er ferdig.
+2. Kryss av for **Add Python to PATH**.
+3. Kjør installasjonen ved å velge **Install Now**.
+4. Velg **Close** når installasjonen er ferdig.
 
 ### Visual Studio Code
 
@@ -40,19 +40,19 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 #### Installasjon
 1. Last ned Visual Studio Code fra [code.visualstudio.com](https://code.visualstudio.com).
 2. Kjør installasjonen.
-3. Velg I accept the agreement og behold standardvalgene gjennom hele veiviseren.
+3. Velg **I accept the agreement** og behold standardvalgene gjennom hele veiviseren.
 4. Åpne programmet.
 
 ![Knappen Open Folder i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode%20Open.png)
 
 #### Legg til mappe
-5. Åpne Explorer (Ctrl+Shift+E) og legg merke til at du får fram et nytt felt til venstre i programvinduet.
+5. Åpne Explorer (**Ctrl+Shift+E**) og legg merke til at du får fram et nytt felt til venstre i programvinduet.
 6. I Explorer-feltet vil det stå: «You have not yet opened a folder».
-7. Velg knappen Open Folder eller bruk Ctrl+K etterfulgt av Ctrl+O.
+7. Velg knappen **Open Folder** eller bruk **Ctrl+K** etterfulgt av **Ctrl+O**.
 
 ![Åpne-dialog i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/Open%20dialog.png)
 
-8. Du får fram en dialogboks. Opprett en ny mappe og gi den et beskrivende navn, for eksempel koding, programmering e.l. Unngå mappenavn som Microbit og Bitbot. Gå inn i den nye mappen og velg deretter knappen Velg mappe.
+8. Du får fram en dialogboks. Opprett en ny mappe og gi den et beskrivende navn, for eksempel koding, programmering e.l. **Unngå mappenavn som Microbit og Bitbot**. Gå inn i den nye mappen og velg deretter knappen **Velg mappe**.
 
 ![Explorer-feltet i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode%20Explorer.png)
 
@@ -61,18 +61,18 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 ![Extension-feltet i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode%20Extension.png)
 
 #### Legg til extensions
-10. Åpne nå Extensions (Ctrl+Shift+X). Dette gir deg et nytt felt til venstre i programvinduet.
-11. Søk etter «python» fra søkefeltet øverst i dette feltet. Installer utvidelsen Python fra Microsoft ved å velge den grønne Install-knappen.
-12. Gå tilbake til søkefeltet og søk etter «micro:bit». Installer utvidelsen micro:bit fra Statped.
+10. Åpne nå Extensions (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
+11. Søk etter «python» fra søkefeltet øverst i dette feltet. Installer utvidelsen **Python** fra **Microsoft** ved å velge den grønne Install-knappen.
+12. Gå tilbake til søkefeltet og søk etter «micro:bit». Installer utvidelsen **micro:bit** fra **Statped**.
 13. Start Visual Studio Code på nytt.
 
 ### Forbered for micro:bit og Bit:bot
 
 Nå har du installert alt som er nødvendig. Kjør nå en kommando i Visual Studio Code for å forberede systemet. Denne kommandoen gjør klar en del filer og innstillinger:
 
-- Åpne Command Palette (Ctrl+Shift+P).
-- Søk etter og velg kommandoen micro:bit Prepare.
-- Når du har fått beskjed om at dette var vellykket, trykk Ctrl+Shift+P og velg kommandoen Reload Window.
+- Åpne Command Palette (**Ctrl+Shift+P**).
+- Søk etter og velg kommandoen **micro:bit Prepare**.
+- Når du har fått beskjed om at dette var vellykket, trykk **Ctrl+Shift+P** og velg kommandoen **Reload Window**.
 
 Du har nå laget et utviklingsmiljø for programmering av micro:bit i Python. Om du ikke forsto alt, så spiller ikke det noen rolle. Men hvis du ønsker å lære mer, finner du mye informasjon på [code.visualstudio.com](https://code.visualstudio.com). Hensikten med denne installasjonsveiviseren, er å gjøre det så enkelt som mulig for eleven.
 
@@ -89,8 +89,8 @@ Utstyr: Visual Studio Code.
 
 I denne deloppgaven skal du lage et lite program som skriver en melding på skjermen. Meldingen skal være fornavnet ditt.
 
-1. Opprett en ny fil (Ctrl+N).
-2. Lagre filen (Ctrl+S). Gi filen et navn (for eksempel navn.py).
+1. Opprett en ny fil (**Ctrl+N**).
+2. Lagre filen (**Ctrl+S**). Gi filen et navn (for eksempel navn.py).
 3. Den første instruksjonen du skal skrive, er en funksjon i Python som heter print. Den brukes for å skrive en melding på skjermen. I dette tilfellet er meldingen navnet ditt (for eksempel Anna). Etter print må selve meldingen stå mellom to parenteser. Og meldingen skal også omsluttes av anførselstegn:
 
 ```
@@ -243,7 +243,7 @@ from bitbot import *
 bitbot.goms(FORWARD, 50, <millisekunder>)
 ```
 
-  Hvilken verdi må du sette inn i stedet for <millisekunder> for at roboten skal gå én meter rett fram? Verdien skal altså oppgis i millisekunder. Hvor mye er det?
+Hvilken verdi må du sette inn i stedet for <millisekunder> for at roboten skal gå én meter rett fram? Verdien skal altså oppgis i millisekunder. Hvor mye er det?
 
 5. Pass på at Bit:bot er slått av (knapp på baksiden) før du overfører programmet!
 6. Lagre programmet ditt, koble til micro:bit og overfør med Ctrl+F5.
