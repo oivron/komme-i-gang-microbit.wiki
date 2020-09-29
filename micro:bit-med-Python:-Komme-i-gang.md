@@ -28,7 +28,7 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 
 ![Installasjonsveiviser for Python](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/python.png)
 
-1. Last ned Python 3 fra [python.org/downloads](python.org/downloads).
+1. Last ned Python 3 fra [python.org/downloads](https://python.org/downloads).
 2. Kryss av for Add Python to PATH.
 3. Kjør installasjonen ved å velge Install Now.
 4. Velg Close når installasjonen er ferdig.
@@ -38,7 +38,7 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 ![Startskjerm for Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/Visual%20Studio%20Code.png)
 
 #### Installasjon
-1. Last ned Visual Studio Code fra [code.visualstudio.com](code.visualstudio.com).
+1. Last ned Visual Studio Code fra [code.visualstudio.com](https://code.visualstudio.com).
 2. Kjør installasjonen.
 3. Velg I accept the agreement og behold standardvalgene gjennom hele veiviseren.
 4. Åpne programmet.
@@ -253,7 +253,7 @@ Hvilken verdi må du sette inn i stedet for <millisekunder> for at roboten skal 
 9. Hvis ikke roboten starter automatisk, kan du trykke på reset-knappen på baksiden av micro:bit.
 10. Hvor langt kjørte roboten? For kort eller for langt? Endre i så fall antall millisekunder i programmet ditt slik at roboten kommer nærmere én meter.
 
-Disse oppgavene er basert på oppgaver fra [oppgaver.kidsakoder.no/microbit](oppgaver.kidsakoder.no/microbit) og [www.vitensenter.no/superbit/elev](www.vitensenter.no/superbit/elev).
+Disse oppgavene er basert på oppgaver fra [oppgaver.kidsakoder.no/microbit](https://oppgaver.kidsakoder.no/microbit) og [www.vitensenter.no/superbit/elev](https://www.vitensenter.no/superbit/elev).
 
 ## Tillegg A: Hurtigtaster
 
@@ -285,7 +285,7 @@ Visual Studio Code har mange hurtigtaster, men strengt tatt trenger man ikke så
 | Sidebar vis/skjul | Ctrl+B |
 | Panel vis/skjul | Ctrl+J |
 
-Visual Studio Code hurtigtaster: [https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf).
+Visual Studio Code hurtigtaster: [code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf).
 
 ## Tillegg B: Rette feil i programmet
 
@@ -305,8 +305,8 @@ NB! Under Problems vil du ikke få fram feil i koden som er knyttet til modulene
 
 Nedenfor finner du lenker til beskrivelse av funksjonene og metodene som er tilgjengelig for micro:bit og Bit:bot XL. I tillegg er det nyttig å ha litt grunnleggende kunnskap om Python.
 
-- micro:bit: [https://microbit-micropython.readthedocs.io/en/latest/index.html](https://microbit-micropython.readthedocs.io/en/latest/index.html)
-- Bit:bot XL: [https://github.com/oivron/bitbotxl](https://github.com/oivron/bitbotxl) eller under
+- micro:bit: [microbit-micropython.readthedocs.io/en/latest/index.html](https://microbit-micropython.readthedocs.io/en/latest/index.html)
+- Bit:bot XL: [github.com/oivron/bitbotxl](https://github.com/oivron/bitbotxl) eller under
 
 ### Bit:bot XL dokumentasjon
 
