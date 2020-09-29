@@ -1,3 +1,5 @@
+[Smartby med micro:bit og Bit:bot XL](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/Smartby%20med%20microbit%20og%20Bitbot.jpg)
+
 ## Innledning
 
 I denne veilederen forklarer vi hvordan du kommer i gang med å programmere micro:bit med Python i Visual Studio Code for Windows. Visual Studio Code er en kildekode-editor, det vil si et program som brukes til å skrive tekstbasert programkode. Å komme i gang krever litt forarbeid, men gir en løsning som er godt egnet for elever som bruker skjermleser og for elever med moderat og alvorlig synssvekkelse som leser visuelt. For veldig mange av disse elevene er tekstbasert programmering det eneste som fungerer. Men løsningen passer også fint for normalt seende elever som ønsker å bruke tekstbasert programmering.
