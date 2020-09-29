@@ -243,7 +243,7 @@ from bitbot import *
 bitbot.goms(FORWARD, 50, <millisekunder>)
 ```
 
-Hvilken verdi må du sette inn i stedet for <millisekunder> for at roboten skal gå én meter rett fram? Verdien skal altså oppgis i millisekunder. Hvor mye er det?
+   Hvilken verdi må du sette inn i stedet for <millisekunder> for at roboten skal gå én meter rett fram? Verdien skal altså oppgis i millisekunder. Hvor mye er det?
 
 5. Pass på at Bit:bot er slått av (knapp på baksiden) før du overfører programmet!
 6. Lagre programmet ditt, koble til micro:bit og overfør med Ctrl+F5.
