@@ -344,7 +344,7 @@ Kjører roboten forover eller bakover med en bestemt hastighet. Retningen bestem
 bitbot.go(FORWARD, 40)
 ```
 
-####goms
+#### goms
 
 ```
 # Direction: FORWARD eller REVERSE.
