@@ -1,4 +1,4 @@
-![micro:bit og Bit:bot XL](https://github.com/oivron/komme-i-gang-microbit/blob/master/microbit-and-Bitbot.jpg)
+![micro:bit og Bit:bot XL](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/microbit-and-Bitbot.jpg)
 
 ## Innledning
 
