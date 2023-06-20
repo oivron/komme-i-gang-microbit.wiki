@@ -38,32 +38,16 @@ Når Python og Visual Studio Code er installert, må du sørge for at du kan bru
 Du har nå et utviklingsmiljø som er godt egnet for programmering av micro:bit og Bit:bot XL i Python.
 
 ## Komme i gang med programmering
-Vi anbefaler å bruke [oppgavene i super:bit-oppdraget](https://github.com/oivron/komme-i-gang-microbit) for å øve på å programmere micro:bit og Bit: XL.
+- Bruk [oppgavene i super:bit-oppdraget](https://github.com/oivron/komme-i-gang-microbit) for å øve på å programmere micro:bit og Bit: XL.
+- Finn ut hvordan du kan [utnytte Visual Studio Code best mulig for elever som er blinde eller har nedsatt syn](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code).
 
-## Tillegg A: Hurtigtaster
+## Tillegg A: Dokumentasjon
+Her finner du lenker til beskrivelse av funksjonene og metodene for micro:bit og Bit:bot XL.
 <details>
 <summary>Klikk for å utvide.</summary>
-
-Visual Studio Code har mange hurtigtaster, men du trenger strengt tatt ikke så mange for å komme i gang. [Her finner du de viktigste hurtigtastene for Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#hurtigtaster).
-
-</details>
-
-## Tillegg B: Rette feil i programmet
-<details>
-<summary>Klikk for å utvide.</summary>
-
-Alle som driver med programmering, skriver feil i programkoden. Derfor er det viktig at du lærer hvordan du kan finne og rette feilene som oppstår i programmet ditt. [Her kan du se hvordan du kan rette feil som oppstår i programkoden din](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#feil-og-advarsler-i-programkoden).
-
-</details>
-
-## Tillegg C: Dokumentasjon
-<details>
-<summary>Klikk for å utvide.</summary>
-
-Nedenfor finner du lenker til beskrivelse av funksjonene og metodene som er tilgjengelig for micro:bit og Bit:bot XL.
 
 - micro:bit: [microbit-micropython.readthedocs.io/en/latest/index.html](https://microbit-micropython.readthedocs.io/en/latest/index.html)
-- Bit:bot XL: [https://github.com/oivron/bitbotxl#usage](https://github.com/oivron/bitbotxl) eller under.
+- Bit:bot XL: [https://github.com/oivron/bitbotxl#usage](https://github.com/oivron/bitbotxl). Dette er i tillegg beskrevet under.
 
 ### Bit:bot XL dokumentasjon
 
