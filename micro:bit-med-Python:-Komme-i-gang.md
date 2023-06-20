@@ -23,17 +23,17 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 [Her kan du lese hvordan du installerer Python og Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-og-klargj%C3%B8ring-windows).
 
 ### Installasjon av extension for micro:bit og Bit:bot XL
-Når Python og Visual Studio Code er installert, må du sørge for at du kan bruke Visual Studio Code med micro:bit og Bit:bot XL:
+Når Python og Visual Studio Code er installert, må du sørge for at du kan bruke Visual Studio Code med micro:bit:
 
 1. Åpne Visual Studio Code.
-2. Åpne Extensions (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
-3. Søk etter *microbit* fra søkefeltet øverst i dette feltet. Installer utvidelsen **micro:bit** fra **Statped**.
+2. Åpne Extensions (**Ctrl+Shift+X**).
+3. Søk etter *microbit* med søkefunksjonen øverst i Extensions-feltet. Installer utvidelsen **micro:bit** fra **Statped**.
 4. Start Visual Studio Code på nytt.
 5. Åpne Command Palette (**Ctrl+Shift+P**).
 6. Søk etter og velg kommandoen **micro:bit Prepare**.
 7. Når du har fått beskjed om at dette var vellykket, trykk **Ctrl+Shift+P** og velg kommandoen **Reload Window**.
 
-Du har nå laget et utviklingsmiljø for programmering av micro:bit i Python.
+Du har et utviklingsmiljø som er godt egnet for programmering av micro:bit og Bit:bot XL i Python.
 
 ## Komme i gang med programmering
 Vi anbefaler å bruke [oppgavene i super:bit-oppdraget](https://github.com/oivron/komme-i-gang-microbit) for å øve på å programmere micro:bit og Bit: XL.
