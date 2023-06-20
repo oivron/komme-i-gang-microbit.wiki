@@ -33,7 +33,7 @@ Når Python og Visual Studio Code er installert, må du sørge for at du kan bru
 6. Søk etter og velg kommandoen **micro:bit Prepare**.
 7. Når du har fått beskjed om at dette var vellykket, trykk **Ctrl+Shift+P** og velg kommandoen **Reload Window**.
 
-Du har et utviklingsmiljø som er godt egnet for programmering av micro:bit og Bit:bot XL i Python.
+Du har nå et utviklingsmiljø som er godt egnet for programmering av micro:bit og Bit:bot XL i Python.
 
 ## Komme i gang med programmering
 Vi anbefaler å bruke [oppgavene i super:bit-oppdraget](https://github.com/oivron/komme-i-gang-microbit) for å øve på å programmere micro:bit og Bit: XL.
