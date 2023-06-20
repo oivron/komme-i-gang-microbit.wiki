@@ -17,8 +17,6 @@ Det blokkbaserte verktøyet [MakeCode](https://makecode.microbit.org/) er i utga
 **NB! For eleven er det viktig at skolen velger enten Visual Studio Code eller MakeCode. Python-koden for micro:bit og Bit:bot vil se forskjellig ut i de to løsningene. Det er derfor ingen god idé å veksle mellom disse. Vi anbefaler at kildekode-editor velges i samarbeid med rådgiver fra Statped.**
 
 ## Installasjon
-Denne installasjonen vil gi deg et utviklingsmiljø som gjør det enkelt for eleven å komme i gang med å programmere micro:bit i Python.
-
 Det første du trenger er selve Python-systemet. Det er en verktøykasse som inneholder forskjellige standard Python-verktøy. Uten den kan ikke datamaskinen forstå Python. Når Python er på plass, kan du installere Visual Studio Code som brukes til å skrive programmene dine. Deretter må du opprette en mappe i Visual Studio Code der programmene dine skal ligge. Du trenger også en extensions (utvidelse av Visual Studio Code) som gir Visual Studio Code Python-funksjonalitet. Til slutt trenger du en extension som gir deg micro:bit-funksjonalitet i Visual Studio Code.
 
 ### Installasjon av Python og Visual Studio Code
