@@ -7,7 +7,7 @@ I denne veilederen forklarer vi hvordan du kommer i gang med å programmere micr
 ### Hvordan bruke micro:bit for elever som er blinde eller har nedsatt syn?
 micro:bit kan brukes alene eller sammen med forskjellige tilbehør. I forbindelse med prosjektet [super:bit](https://www.superbit.no/) er roboten Bit:bot XL veldig aktuell. Dette dokumentet beskriver derfor også hvordan du kan komme i gang med Bit:bot XL. Det er viktig at micro:bit programmeres slik at den gir mening for elever som har nedsatt syn eller er blinde. Skjermen (LED-matrisen) på micro:bit er derfor ikke interessant å bruke, i hvert fall ikke alene. Derimot kan lyd, både i form av musikk og syntetisk tale, samt bevegelse være spennende.
 
-![micro:bit og Bit:bot XL](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VisualStudioCode.jpg)
+![Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VisualStudioCode.jpg)
 ### Hvorfor Python og Visual Studio Code?
 For elever som er blinde, er blokkbasert programmering umulig. De kan ikke dra og slippe blokker slik seende elever kan. Blokkbasert programmering er også vanskelig for mange elever med nedsatt syn. Flere av de mest kjente løsningene for blokkbasert programmering har dårlige tilpasningsmuligheter, det vil si mangelfulle muligheter for forstørring og kontrastforbedringer.
 
