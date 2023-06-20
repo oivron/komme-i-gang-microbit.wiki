@@ -22,7 +22,9 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 ### Installasjon av Python og Visual Studio Code
 [Her kan du lese hvordan du installerer Python og Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-og-klargj%C3%B8ring-windows).
 
-### Installasjon av extension for micro:bit og Bit:bot
+### Installasjon av extension for micro:bit og Bit:bot XL
+Når Python og Visual Studio Code er installert, må du sørge for at du kan bruke Visual Studio Code med micro:bit og Bit:bot XL:
+
 1. Åpne Visual Studio Code.
 2. Åpne Extensions (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
 3. Søk etter *microbit* fra søkefeltet øverst i dette feltet. Installer utvidelsen **micro:bit** fra **Statped**.
