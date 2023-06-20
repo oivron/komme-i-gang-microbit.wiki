@@ -2,123 +2,68 @@
 
 ## Innledning
 
-I denne veilederen forklarer vi hvordan du kommer i gang med å programmere micro:bit med Python i Visual Studio Code for Windows. Visual Studio Code er en kildekode-editor, det vil si et program som brukes til å skrive tekstbasert programkode. Å komme i gang krever litt forarbeid, men gir en løsning som er godt egnet for elever som bruker skjermleser og for elever med moderat og alvorlig synssvekkelse som leser visuelt. For veldig mange av disse elevene er tekstbasert programmering det eneste som fungerer. Men løsningen passer også fint for normalt seende elever som ønsker å bruke tekstbasert programmering.
+I denne veilederen forklarer vi hvordan du kommer i gang med å programmere micro:bit med Python i Visual Studio Code for Windows. Visual Studio Code er en kildekode-editor, det vil si et program som brukes til å skrive tekstbasert programkode. Å komme i gang krever litt forarbeid, men gir en løsning som er godt egnet for elever med blindhet, svaksynthet og hjernerelaterte synsvansker. For veldig mange av disse elevene er tekstbasert programmering det eneste som fungerer. Men løsningen passer også fint for normalt seende elever som ønsker å bruke tekstbasert programmering.
 
-For å komme i gang må du først gå gjennom kapittelet om installasjon. Tilleggene er nyttige for å få mer ut av programmeringen og micro:bit, men ikke strengt tatt nødvendige for å ta fatt på oppgavene.
-
-micro:bit kan brukes alene eller sammen med forskjellige tilbehør. I forbindelse med prosjektet [super:bit](https://www.vitensenter.no/superbit/) er roboten Bit:bot veldig aktuell. Dette dokumentet beskriver derfor også hvordan du kan komme i gang med Bit:bot. Det er viktig at micro:bit programmeres slik at den gir mening for elever som ikke ser. LED-matrisen på micro:bit er derfor ikke interessant å bruke, i hvert fall ikke alene. Derimot kan lyd, både i form av musikk og syntetisk tale, samt bevegelse være spennende.
-
-Husk at denne veilederen ikke gir noen innføring i bruk av Python. Grunnleggende kunnskap om tekstprogrammering eller Python anbefales. Det finnes mange ressurser som kan gi deg en god introduksjon til dette programmeringsspråket. Det finnes også tilbud om videreutdanning flere steder. Et eksempel er Universitetet i Oslos tilbud ProFag. ProFag tilbyr etterutdanning i programmering med kursrekke for henholdsvis ungdomsskolen og videregående skole. Alle ressursene til kursene ligger åpne på [universitetets nettsider](https://www.mn.uio.no/kurt/livslang-lering/profag/index.html).
+### Hvordan bruke micro:bit for elever som er blinde eller har nedsatt syn?
+micro:bit kan brukes alene eller sammen med forskjellige tilbehør. I forbindelse med prosjektet [super:bit](https://www.superbit.no/) er roboten Bit:bot XL veldig aktuell. Dette dokumentet beskriver derfor også hvordan du kan komme i gang med Bit:bot XL. Det er viktig at micro:bit programmeres slik at den gir mening for elever som har nedsatt syn eller er blinde. Skjermen (LED-matrisen) på micro:bit er derfor ikke interessant å bruke, i hvert fall ikke alene. Derimot kan lyd, både i form av musikk og syntetisk tale, samt bevegelse være spennende.
 
 ### Hvorfor Python og Visual Studio Code?
+For elever som er blinde, er blokkbasert programmering umulig. De kan ikke dra og slippe blokker slik seende elever kan. Blokkbasert programmering er også vanskelig for mange elever med nedsatt syn. Flere av de mest kjente løsningene for blokkbasert programmering har dårlige tilpasningsmuligheter, det vil si mangelfulle muligheter for forstørring og kontrastforbedringer.
 
-Python er et av de mest utbredte programmeringsspråkene og brukes mye som introduksjon til tekstbasert programmering. Det regnes som et språk det er enkelt å komme i gang med. Det brukes i veldig mange sammenhenger og er derfor et naturlig valg. Men blokkbasert programmering blir ofte ansett som enklere enn tekstbasert. Man slipper å forholde seg direkte til programkoden. I stedet trenger man bare velge blokker med ferdig kode. Som en konsekvens av det, vil man ikke få syntaksfeil i koden. Men tekstbasert programmering trenger ikke være så vanskelig. Dessuten har blokkbasert programmering sine ulemper. Fordelen ved å slippe syntaksfeil i koden er samtidig en stor ulempe. Det å finne og rette feil er en veldig viktig del av å programmere. Alle skriver feil i programkoden, også profesjonelle. Dessuten er blokkbasert programmering uansett bare en start. Skal man fortsette med programmering, vil man før eller siden møte et tekstbasert programmeringsspråk. Det er dette som brukes profesjonelt og i høyere utdanning. Tekstbasert programmering er faktisk like morsomt som blokkbasert. For elever som bruker leselist, er blokkbasert programmering umulig. Det gjelder også for mange elever med alvorlig synssvekkelse som leser visuelt. Flere av de mest kjente løsningene for blokkbasert programmering har dårlige tilpasningsmuligheter, det vil si mangelfulle muligheter for forstørring og kontrastforbedringer.
+Python er i dag det mest dominerende programmeringsspråket i skolen. Derfor er Python et godt valgt også til programmering av micro:bit.
 
-I Norge har vitensentrene en nøkkelrolle i prosjektet super:bit. Det er vitensentrene som gir opplæring i programmering av micro:bit til elever og lærere. Og det du får er opplæring i bruk av blokkbasert programmering med [MakeCode](https://makecode.microbit.org/). Men MakeCode kan også brukes til å programmere micro:bit med Python. Hvorfor ikke da like gjerne la eleven bruke MakeCode som Visual Studio Code? Jo, det er mulig, men Visual Studio Code vil likevel være den beste løsningen for elever som bruker leselist og for mange elever med alvorlig synssvekkelse som leser visuelt. Grunnen er at programmet har langt bedre tilpasningsmuligheter, flere hurtigtaster og vil fungere bedre med hjelpemiddelteknologien. Både Visual Studio Code og MakeCode fungerer brukbart sammen med skjermleseren JAWS, men aller best med skjermleseren NVDA.
+Det blokkbaserte verktøyet [MakeCode](https://makecode.microbit.org/) er i utgangspunktet den vanligste løsningen for å programmere micro:bit. Men MakeCode kan også brukes til å programmere micro:bit med Python. Hvorfor ikke bruke MakeCode ? Det er mulig, men Visual Studio Code vil likevel være den beste løsningen for blinde elever og for mange elever med nedsatt syn. Grunnen er at programmet har langt bedre tilpasningsmuligheter, flere hurtigtaster og vil fungere bedre med hjelpemiddelteknologien.
 
 **NB! For eleven er det viktig at skolen velger enten Visual Studio Code eller MakeCode. Python-koden for micro:bit og Bit:bot vil se forskjellig ut i de to løsningene. Det er derfor ingen god idé å veksle mellom disse. Vi anbefaler at kildekode-editor velges i samarbeid med rådgiver fra Statped.**
-
 
 ## Installasjon
 Denne installasjonen vil gi deg et utviklingsmiljø som gjør det enkelt for eleven å komme i gang med å programmere micro:bit i Python.
 
-Det første du trenger er selve Python-systemet. Det er en verktøykasse som inneholder forskjellige standard Python-verktøy. Uten den kan ikke datamaskinen forstå Python. Når Python er på plass, kan du installere Visual Studio Code som brukes til å skrive programmene dine. Deretter må du opprette en mappe i Visual Studio Code der programmene dine skal ligge. Og til slutt trenger du to extensions som danner en kobling mellom Visual Studio Code og Python-systemet. Extensions er utvidelser til Visual Studio Code som gir deg funksjonalitet som programmet ikke har som standard.
+Det første du trenger er selve Python-systemet. Det er en verktøykasse som inneholder forskjellige standard Python-verktøy. Uten den kan ikke datamaskinen forstå Python. Når Python er på plass, kan du installere Visual Studio Code som brukes til å skrive programmene dine. Deretter må du opprette en mappe i Visual Studio Code der programmene dine skal ligge. Du trenger også en extensions (utvidelse av Visual Studio Code) som gir Visual Studio Code Python-funksjonalitet. Til slutt trenger du en extension som gir deg micro:bit-funksjonalitet i Visual Studio Code.
 
-### Python
+### Installasjon av Python og Visual Studio Code
+[Her kan du lese hvordan du installerer Python og Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-og-klargj%C3%B8ring-windows).
 
 ![Installasjonsveiviser for Python](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/python.png)
 
-1. Last ned Python 3 fra [python.org/downloads](https://python.org/downloads).
-2. Kryss av for **Add Python to PATH**.
-3. Kjør installasjonen ved å velge **Install Now**.
-4. Velg **Close** når installasjonen er ferdig.
+### Installasjon av extension for micro:bit og Bit:bot
+1. Åpne Visual Studio Code.
+2. Åpne Extensions (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
+3. Søk etter *microbit* fra søkefeltet øverst i dette feltet. Installer utvidelsen **micro:bit** fra **Statped**.
+4. Start Visual Studio Code på nytt.
+5. Åpne Command Palette (**Ctrl+Shift+P**).
+6. Søk etter og velg kommandoen **micro:bit Prepare**.
+7. Når du har fått beskjed om at dette var vellykket, trykk **Ctrl+Shift+P** og velg kommandoen **Reload Window**.
 
-### Visual Studio Code
-
-#### Grunnleggende
-
-1. Installer først selve appen. [Installasjonen av Visual Studio Code er beskrevet her](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-windows).
-
-![Extension-feltet i Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode%20Extension.png)
-
-#### Legg til extensions
-10. Åpne nå Extensions (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
-11. Søk etter «python» fra søkefeltet øverst i dette feltet. Installer utvidelsen **Python** fra **Microsoft** ved å velge den grønne Install-knappen.
-12. Gå tilbake til søkefeltet og søk etter «micro:bit». Installer utvidelsen **micro:bit** fra **Statped**.
-13. Start Visual Studio Code på nytt.
-
-### Forbered for micro:bit og Bit:bot
-
-Nå har du installert alt som er nødvendig. Kjør nå en kommando i Visual Studio Code for å forberede systemet. Denne kommandoen gjør klar en del filer og innstillinger:
-
-- Åpne Command Palette (**Ctrl+Shift+P**).
-- Søk etter og velg kommandoen **micro:bit Prepare**.
-- Når du har fått beskjed om at dette var vellykket, trykk **Ctrl+Shift+P** og velg kommandoen **Reload Window**.
-
-Du har nå laget et utviklingsmiljø for programmering av micro:bit i Python. Om du ikke forsto alt, så spiller ikke det noen rolle. Men hvis du ønsker å lære mer, finner du mye informasjon på [code.visualstudio.com](https://code.visualstudio.com). Hensikten med denne installasjonsveiviseren, er å gjøre det så enkelt som mulig for eleven.
-
+Du har nå laget et utviklingsmiljø for programmering av micro:bit i Python.
 
 ## Komme i gang med programmering
-
-Vi anbefaler å bruke [oppgavene i super:bit-oppdraget](https://github.com/oivron/komme-i-gang-microbit) for å øve på å programmere micro:bit og Bit:bot.
+Vi anbefaler å bruke [oppgavene i super:bit-oppdraget](https://github.com/oivron/komme-i-gang-microbit) for å øve på å programmere micro:bit og Bit: XL.
 
 ## Tillegg A: Hurtigtaster
 <details>
 <summary>Klikk for å utvide.</summary>
 
-Visual Studio Code har mange hurtigtaster, men strengt tatt trenger man ikke så mange for å bruke programmet.
+Visual Studio Code har mange hurtigtaster, men du trenger strengt tatt ikke så mange for å komme i gang. [Her finner du de viktigste hurtigtastene for Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#hurtigtaster).
 
-### Generelle
-
-| Kommando | Hurtigtast |
-| ----------- | ----------- |
-| Ny fil | **Ctrl+N** |
-| Lagre fil | **Ctrl+S** |
-| Åpne fil | **Ctrl+O** |
-| Overføre program til micro:bit | **Ctrl+F5** |
-| Problems (feil og advarsler) | **Ctrl+Shift+M** |
-| Gå til terminal | **Ctrl+Ø** |
-| Gå til editor (fil) | **Ctrl+1** |
-
-### Tillegg for elever som leser visuelt
-
-| Kommando | Hurtigtast |
-| ----------- | ----------- |
-| Color Theme (fargeoppsett) | **Ctrl+K, Ctrl+T** |
-| File Icon Theme (visning av ikoner) | **Ctrl+Shift+P**, søk etter “file icon theme” |
-| Zoom | **Ctrl++/Ctrl+-** |
-| Zen mode (enkelt oppsett) | **Ctrl+K, Z** |
-| Sidebar vis/skjul | **Ctrl+B** |
-| Panel vis/skjul | **Ctrl+J** |
-
-Visual Studio Code hurtigtaster: [code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf).
 </details>
 
 ## Tillegg B: Rette feil i programmet
 <details>
 <summary>Klikk for å utvide.</summary>
 
-Alle som driver med programmering, skriver feil i programkoden. Derfor er det viktig å lære hvordan man kan finne og rette de feilene som oppstår.
+Alle som driver med programmering, skriver feil i programkoden. Derfor er det viktig at du lærer hvordan du kan finne og rette feilene som oppstår i programmet ditt. [Her kan du se hvordan du kan rette feil som oppstår i programkoden din](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#feil-og-advarsler-i-programkoden).
 
-![Visual Studio code feilretting](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VSCode%20Linter.png)
-
-### Problems
-
-I panelet Problems (**Ctrl+Shift+M**) vises en liste over advarsler og feil i programkoden din. Dette er feil og advarsler som dukker opp mens du programmerer. Bruk pil opp eller ned for å se advarslene i lista. Trykk Enter for å gå direkte til det stedet i programkoden som advarselen viser til.
-
-Vær klar over at lista viser feil og advarsler for alle åpne filer i Visual Studio Code. Det kan derfor lønne seg å bare ha en fil åpen av gangen.
-
-**NB!** Under Problems vil du ikke få fram feil i koden som er knyttet til modulene music og speech.
 </details>
 
 ## Tillegg C: Dokumentasjon
 <details>
 <summary>Klikk for å utvide.</summary>
 
-Nedenfor finner du lenker til beskrivelse av funksjonene og metodene som er tilgjengelig for micro:bit og Bit:bot XL. I tillegg er det nyttig å ha litt grunnleggende kunnskap om Python.
+Nedenfor finner du lenker til beskrivelse av funksjonene og metodene som er tilgjengelig for micro:bit og Bit:bot XL.
 
 - micro:bit: [microbit-micropython.readthedocs.io/en/latest/index.html](https://microbit-micropython.readthedocs.io/en/latest/index.html)
-- Bit:bot XL: [github.com/oivron/bitbotxl](https://github.com/oivron/bitbotxl) eller under
+- Bit:bot XL: [https://github.com/oivron/bitbotxl#usage](https://github.com/oivron/bitbotxl) eller under.
 
 ### Bit:bot XL dokumentasjon
 
@@ -134,7 +79,7 @@ Husk at Bit:bot XL består av to elektromotorer – en på hvert hjul. Slike mot
 bias(direction, percent)
 ```
 
-Brukes for å korrigere Bit:bot slik at den ikke drar mot høyre eller venstre, men følger en rett linje. Hvis roboten drar mot høyre med for eksempel 10 cm over en distanse på 1 meter, kan dette korrigeres ved å velge direction=left og percent=10:
+Brukes for å korrigere Bit:bot XL slik at den ikke drar mot høyre eller venstre, men følger en rett linje. Hvis roboten drar mot høyre med for eksempel 10 cm over en distanse på 1 meter, kan dette korrigeres ved å velge direction=left og percent=10:
 
 ```
 bitbot.bias(LEFT, 10)
@@ -256,14 +201,4 @@ stop()
 Stopper roboten.
 
 Vær oppmerksom på at de metodene som har duration som parameter, automatisk vil bruke metoden stop. Du trenger for eksempel ikke bruke stop etter at du har brukt spinms. spinms stopper roboten automatisk etter angitt tid.
-</details>
-
-## Tillegg D: Ressurser
-<details>
-<summary>Klikk for å utvide.</summary>
-
-- Visual Studio Code hurtigtaster: [https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf](https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf)
-- micro:bit dokumentasjon: [https://microbit-micropython.readthedocs.io/en/latest/index.html](https://microbit-micropython.readthedocs.io/en/latest/index.html)
-- Bit:bot XL dokumentasjon: [https://github.com/oivron/bitbotxl](https://github.com/oivron/bitbotxl)
-- Superbit: [https://www.vitensenter.no/superbit/](https://www.vitensenter.no/superbit/)
 </details>
