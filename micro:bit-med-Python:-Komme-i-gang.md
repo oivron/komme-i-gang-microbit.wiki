@@ -12,7 +12,7 @@ For elever som er blinde, er blokkbasert programmering umulig. De kan ikke dra o
 
 Python er i dag det mest dominerende programmeringsspråket i skolen. Derfor er Python et godt valgt også til programmering av micro:bit.
 
-Det blokkbaserte verktøyet [MakeCode](https://makecode.microbit.org/) er i utgangspunktet den vanligste løsningen for å programmere micro:bit. Men MakeCode kan også brukes til å programmere micro:bit med Python. Hvorfor ikke bruke MakeCode ? Det er mulig, men Visual Studio Code vil likevel være den beste løsningen for blinde elever og for mange elever med nedsatt syn. Grunnen er at programmet har langt bedre tilpasningsmuligheter, flere hurtigtaster og vil fungere bedre med hjelpemiddelteknologien.
+Det blokkbaserte verktøyet [MakeCode](https://makecode.microbit.org/) er i utgangspunktet den vanligste løsningen for å programmere micro:bit. Men MakeCode kan også brukes til å programmere micro:bit med Python. Hvorfor ikke bruke MakeCode? Det er mulig, men Visual Studio Code vil likevel være den beste løsningen for blinde elever og for mange elever med nedsatt syn. Grunnen er at programmet har langt bedre tilpasningsmuligheter, flere hurtigtaster og vil fungere bedre med hjelpemiddelteknologien.
 
 **NB! For eleven er det viktig at skolen velger enten Visual Studio Code eller MakeCode. Python-koden for micro:bit og Bit:bot vil se forskjellig ut i de to løsningene. Det er derfor ingen god idé å veksle mellom disse. Vi anbefaler at kildekode-editor velges i samarbeid med rådgiver fra Statped.**
 
