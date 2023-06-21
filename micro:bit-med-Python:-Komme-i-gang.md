@@ -1,5 +1,5 @@
 ![Mikrokontrolleren micro:bit og roboten Bit:bot XL](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/microbit-and-Bitbot.jpg)
-*Mikrokontrolleren micro:bit og roboten Bit:bot XL*
+*Mikrokontrolleren micro:bit og roboten Bit:bot XL.*
 
 ## Innledning
 
@@ -9,7 +9,7 @@ I denne veilederen forklarer vi hvordan du kommer i gang med å programmere micr
 micro:bit kan brukes alene eller sammen med forskjellige tilbehør. I forbindelse med prosjektet [super:bit](https://www.superbit.no/) er roboten Bit:bot XL veldig aktuell. Dette dokumentet beskriver derfor også hvordan du kan komme i gang med Bit:bot XL. Det er viktig at micro:bit programmeres slik at den gir mening for elever som har nedsatt syn eller er blinde. Skjermen (LED-matrisen) på micro:bit er derfor ikke interessant å bruke, i hvert fall ikke alene. Derimot kan lyd, både i form av musikk og syntetisk tale, samt bevegelse være spennende.
 
 ![Programmering av micro:bit med Visual Studio Codes](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VisualStudioCode.png)
-*Programmering av micro:bit med Visual Studio Codes*
+*Visual Studio Codes programvindu. Programmering av micro:bit.*
 
 
 ### Hvorfor Python og Visual Studio Code?
@@ -28,7 +28,7 @@ Det første du trenger er selve Python-systemet. Det er en verktøykasse som inn
 [Her kan du lese hvordan du installerer Python og Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-og-klargj%C3%B8ring-windows).
 
 ![micro:bit Extension for Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VisualStudioCodeExt.png)
-*micro:bit Extension for Visual Studio Code*
+*micro:bit Extension for Visual Studio Code.*
 
 ### Installasjon av extension for micro:bit og Bit:bot XL
 Når Python og Visual Studio Code er installert, må du sørge for at du kan bruke Visual Studio Code med micro:bit:
