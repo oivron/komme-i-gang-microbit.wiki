@@ -25,7 +25,7 @@ Det blokkbaserte verktøyet [MakeCode](https://makecode.microbit.org/) er i utga
 Det første du trenger er selve Python-systemet. Det er en verktøykasse som inneholder forskjellige standard Python-verktøy. Uten den kan ikke datamaskinen forstå Python. Når Python er på plass, kan du installere Visual Studio Code som brukes til å skrive programmene dine. Deretter må du opprette en mappe i Visual Studio Code der programmene dine skal ligge. Du trenger også en extensions (utvidelse av Visual Studio Code) som gir Visual Studio Code Python-funksjonalitet. Til slutt trenger du en extension som gir deg micro:bit-funksjonalitet i Visual Studio Code.
 
 ### Installasjon av Python og Visual Studio Code
-[Her kan du lese hvordan du installerer Python og Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-og-klargj%C3%B8ring-windows).
+- [Her kan du lese hvordan du installerer Python og Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code#installasjon-og-klargj%C3%B8ring-windows).
 
 ![micro:bit Extension for Visual Studio Code](https://github.com/oivron/komme-i-gang-microbit/blob/master/img/VisualStudioCodeExt.png)
 *micro:bit Extension for Visual Studio Code.*
